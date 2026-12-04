@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria Viva</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+
+  <!-- Barra de topo (Navbar) -->
+  <nav class="navbar navbar-dark bg-primary shadow-sm">
+    <div class="container">
+      <span class="navbar-brand mb-0 h1">Galeria Viva</span>
+    </div>
+  </nav>
+
+  <!-- Conteúdo Principal -->
+  <main class="container my-4 flex-grow-1">
+    <!-- Botões de filtro (Button group) -->
+    <div class="d-flex justify-content-center mb-4">
+      <div class="btn-group" role="group" aria-label="Filtros de categoria" id="botoes-filtro">
+        <button type="button" class="btn btn-primary" data-categoria="Todas">Todas</button>
+        <button type="button" class="btn btn-outline-primary" data-categoria="Natureza">Natureza</button>
+        <button type="button" class="btn btn-outline-primary" data-categoria="Cidade">Cidade</button>
+        <button type="button" class="btn btn-outline-primary" data-categoria="Animais">Animais</button>
+      </div>
+    </div>
+
+    <!-- Grade responsiva (1 col celular, 2 tablet, 3 desktop) -->
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="galeria"></div>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal fade" id="modalFoto" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalTitulo">Título da Foto</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img id="modalImagem" src="" alt="" class="img-fluid rounded">
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-light py-4 mt-auto border-top border-secondary">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+        
+        <!-- Esquerda: Nome da Disciplina -->
+        <div class="text-center text-md-start">
+          <span class="fw-semibold">Galeria Viva</span>
+          <span class="text-secondary mx-2">|</span>
+          <small class="text-secondary">imagens incriveis</small>
+        </div>
+  
+        <!-- Direita: Redes Sociais / Contato -->
+        <div class="d-flex align-items-center gap-3">
+          <a href="https://github.com" target="_blank" class="text-secondary text-decoration-none fs-5" aria-label="GitHub">
+            <i class="bi bi-github"></i>
+          </a>
+          <a href="https://instagram.com" target="_blank" class="text-secondary text-decoration-none fs-5" aria-label="Instagram">
+            <i class="bi bi-instagram"></i>
+          </a>
+          <a href="https://x.com" target="_blank" class="text-secondary text-decoration-none fs-5" aria-label="X">
+            <i class="bi bi-twitter-x"></i>
+          </a>
+          <a href="mailto:seuemail@gmail.com" class="text-secondary text-decoration-none fs-5" aria-label="Gmail">
+            <i class="bi bi-envelope-fill"></i>
+          </a>
+        </div>
+  
+      </div>
+    </div>
+  </footer>
+  
+
+  <!-- JS do Bootstrap + Seu script.js -->
+  <script src="https://jsdelivr.net"></script>
+  <script src="script.js"></script>
+</body>
+</html>
